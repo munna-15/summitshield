@@ -1,0 +1,14 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+@layer base{html{scroll-behavior:smooth}body{@apply bg-surface text-[17px] leading-relaxed text-slate-600 antialiased}
+h1,h2,h3{@apply font-head font-extrabold leading-[1.05] tracking-tight text-brand}
+:focus-visible{@apply outline outline-[3px] outline-offset-2 outline-orange-400}}
+@layer components{
+.btn{@apply inline-flex items-center justify-center gap-2 rounded-lg border-2 border-accent bg-accent px-6 py-3 font-bold text-white shadow-md shadow-orange-900/20 transition duration-200 hover:-translate-y-0.5 hover:brightness-95 hover:shadow-lg}
+.btn-o{@apply border-brand bg-transparent text-brand shadow-none}
+.on-dark .btn-o{@apply border-white text-white}
+.card{@apply rounded-xl border border-slate-200 bg-white p-6 shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-xl}
+.card img{@apply transition duration-700}.card:hover img{@apply scale-105}
+.wrap{@apply mx-auto max-w-6xl px-5}.sec{@apply py-16 md:py-24}
+.field{@apply w-full rounded-lg border border-slate-300 bg-white p-3 transition focus:border-accent focus:ring-2 focus:ring-orange-200}
+.ph{@apply grid aspect-[4/3] place-items-center rounded-xl bg-gradient-to-br from-slate-600 to-slate-800 text-sm font-bold text-white}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
